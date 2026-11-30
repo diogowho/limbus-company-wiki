@@ -42,14 +42,51 @@ Gerir *Identities*, *E.G.O*, resistências e sinergias de *Sin* dentro do própr
 
 ## Desenvolvimento
 
-Clonar o repositório:
+### Ambiente e versões
+
+- **Node.js:** `v26.13.1` (npm `11.20.0`)
+- **Expo SDK:** `58` (`expo ~58.1.0`)
+- **React Native:** `0.88.1`
+- **TypeScript:** `~6.0.3`
+
+### Bibliotecas base
+
+| Biblioteca | Utilização | Licença |
+| --- | --- | --- |
+| [Expo](https://expo.dev) | Framework e ferramentas de desenvolvimento React Native | MIT |
+| [React Native](https://reactnative.dev) | Interface nativa multiplataforma (Android / iOS / Web) | MIT |
+| [expo-status-bar](https://docs.expo.dev/versions/latest/sdk/status-bar/) | Controlo da barra de estado nativa | MIT |
+| [expo-splash-screen](https://docs.expo.dev/versions/latest/sdk/splash-screen/) | Configuração do ecrã inicial (*splash screen*) | MIT |
+| [TypeScript](https://www.typescriptlang.org) | Tipagem estática | Apache-2.0 |
+| [ESLint](https://eslint.org) / [eslint-config-expo](https://docs.expo.dev/guides/using-eslint/) | Análise estática e qualidade de código | MIT |
+
+### Instalação e execução local
+
+1. Clonar o repositório:
 
 ```bash
 git clone https://github.com/marceloxf/Limbus-Company-Wiki.git
 cd Limbus-Company-Wiki
 ```
 
-As instruções de instalação de dependências e execução local serão adicionadas assim que a estrutura do projeto estiver configurada.
+2. Instalar as dependências:
+
+```bash
+npm install
+```
+
+3. Iniciar o servidor de desenvolvimento Expo:
+
+```bash
+npx expo start
+```
+
+4. Verificar qualidade do código (TypeScript e ESLint):
+
+```bash
+npm run typecheck
+npm run lint
+```
 
 ## Equipa
 
