@@ -58,7 +58,7 @@ Projeto desenvolvido para a UC de Programação de Aplicações Móveis (docente
 - Marcelo Ferreira
 - Diogo Alexandre Santos
 - Leonardo Silva
-- Filipe Santos
+- Fellipe Santos
 
 ## Aviso
 
