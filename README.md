@@ -45,7 +45,7 @@ Gerir *Identities*, *E.G.O*, resistências e sinergias de *Sin* dentro do própr
 Clonar o repositório:
 
 ```bash
-git clone https://github.com/OnlyAiSlopAllowed/Limbus-Company-Wiki.git
+git clone https://github.com/marceloxf/Limbus-Company-Wiki.git
 cd Limbus-Company-Wiki
 ```
 
