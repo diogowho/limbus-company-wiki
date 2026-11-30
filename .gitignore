@@ -1,0 +1,89 @@
+# Dependências (Node / Package Managers)
+node_modules/
+.pnp/
+.pnp.js
+jspm_packages/
+
+# Expo & Metro Bundler
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+.metro-cache/
+
+# Builds Nativos (Android / iOS - Continuous Native Generation)
+/android/
+/ios/
+build/
+DerivedData/
+.kotlin/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.ipa
+*.ap_
+*.dex
+*.hprof
+
+# Certificados, Keystores e Assinatura Digital
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.orig.*
+
+# Variáveis de Ambiente, API Keys (Steam API) e Autenticação (Conta de Utilizador / Notificações)
+.env
+.env.*
+!.env.example
+google-services.json
+GoogleService-Info.plist
+
+# Base de Dados Local e Cache Offline (Catálogo de Identities/E.G.O e Presets do Teambuilder)
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+.cache/
+
+# TypeScript, Linting e Testes
+*.tsbuildinfo
+.eslintcache
+coverage/
+.jest/
+
+# Logs e Debug
+logs/
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.*
+lerna-debug.log*
+
+# Editores e IDEs
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistema Operativo e Ficheiros Temporários (Office / Sketches)
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.~lock.*
