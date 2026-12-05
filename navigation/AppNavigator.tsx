@@ -4,6 +4,7 @@ import React from 'react';
     import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
     import { createNativeStackNavigator } from '@react-navigation/native-stack';
     import { RootStackParamList, TabParamList } from './types';
+    import SettingsScreen from '../src/features/settings/SettingsScreen';
 
     const Tab = createBottomTabNavigator<TabParamList>();
     const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -19,7 +20,6 @@ import React from 'react';
     const HomeScreen = () => <PlaceholderScreen title="Home Screen" />;
     const DatabaseScreen = () => <PlaceholderScreen title="Database Screen" />;
     const TeambuilderScreen = () => <PlaceholderScreen title="Teambuilder Screen" />;
-    const SettingsScreen = () => <PlaceholderScreen title="Settings Screen" />;
     const LoginScreen = () => <PlaceholderScreen title="Login Screen" />;
     const RegisterScreen = () => <PlaceholderScreen title="Register Screen" />;
     const IDDetailsScreen = () => <PlaceholderScreen title="ID Details Screen" />;
